@@ -1,6 +1,0 @@
-streamlit>=1.60
-plotly
-pandas
-numpy
-scikit-learn
-openpyxl
